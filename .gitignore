@@ -1,0 +1,15 @@
+venv/
+yolov8n.pt
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.DS_Store
+*.egg
+dist/
+build/
+.env
+.vscode/
+.idea/
+*.log
+air_drawing_out/
